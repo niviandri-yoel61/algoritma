@@ -1,0 +1,8 @@
+# ===============================
+# PROGRAM 6: EXIT
+# ===============================
+def program_exit():
+    print("=== PROGRAM EXIT ===")
+    input("Tekan ENTER untuk keluar...")
+    print("Program dihentikan.")
+

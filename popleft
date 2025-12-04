@@ -1,0 +1,12 @@
+# ===============================
+# PROGRAM 4: POPLEFT
+# ===============================
+def program_pop_left():
+    stack = deque(["A","B","C"])
+    print("=== PROGRAM POPLEFT ===")
+    print("Stack awal:", list(stack))
+    if stack:
+        print("Data di-pop kiri:", stack.popleft())
+    else:
+        print("Stack kosong")
+    print("Stack sekarang:", list(stack))

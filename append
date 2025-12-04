@@ -1,0 +1,12 @@
+# ===============================
+# PROGRAM 1: APPEND
+# ===============================
+def program_append():
+    stack = deque()
+    print("=== PROGRAM APPEND ===")
+    while True:
+        data = input("Masukkan data (stop untuk selesai): ")
+        if data.lower() == "stop":
+            break
+        stack.append(data)
+        print("Stack:", list(stack))

@@ -1,0 +1,9 @@
+# ===============================
+# PROGRAM 5: CLEAR
+# ===============================
+def program_clear():
+    stack = deque(["X","Y","Z"])
+    print("=== PROGRAM CLEAR ===")
+    print("Stack awal:", list(stack))
+    stack.clear()
+    print("Stack dibersihkan:", list(stack))

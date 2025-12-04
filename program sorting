@@ -1,0 +1,29 @@
+# ===============================
+# PROGRAM 7: SORTING (NO 3)
+# ===============================
+def merge_sort_desc(arr):
+    if len(arr) <= 1:
+        return arr
+    mid = len(arr)//2
+    left = merge_sort_desc(arr[:mid])
+    right = merge_sort_desc(arr[mid:])
+    return merge_desc(left,right)
+
+def merge_desc(left,right):
+    hasil=[]
+    i=j=0
+    while i < len(left) and j < len(right):
+        if left[i] > right[j]:
+            hasil.append(left[i]); i+=1
+        else:
+            hasil.append(right[j]); j+=1
+    hasil.extend(left[i:])
+    hasil.extend(right[j:])
+    return hasil
+
+def program_sorting():
+    angka = [12,45,5,57,32,66,78,10,17,9]
+    print("=== PROGRAM SORTING MERGE SORT DESC ===")
+    print("Data awal:", angka)
+    hasil = merge_sort_desc(angka)
+    print("Hasil sorting (besar -> kecil):", hasil)

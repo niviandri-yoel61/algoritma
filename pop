@@ -1,0 +1,12 @@
+# ===============================
+# PROGRAM 3: POP
+# ===============================
+def program_pop():
+    stack = deque(["A","B","C"])
+    print("=== PROGRAM POP ===")
+    print("Stack awal:", list(stack))
+    if stack:
+        print("Data di-pop:", stack.pop())
+    else:
+        print("Stack kosong")
+    print("Stack sekarang:", list(stack))
